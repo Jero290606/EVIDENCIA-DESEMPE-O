@@ -1,0 +1,113 @@
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  font-family: sans-serif;
+}
+
+.contenedor-principal {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+}
+
+.columna-izquierda {
+  width: 20%;
+  background-color: #cdbdb4;
+  padding: 32px;
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  box-sizing: border-box;
+}
+
+.columna-derecha {
+  flex: 1;
+  background-color: #f3ebe9;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.componente-uno {
+  width: 99.8%;
+  height: 100px;
+  background-color: #ded3cb;
+  border: none;
+  border: 1px solid #b8aca3;
+  border-radius: 10px;
+  box-shadow: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #333;
+}
+
+.componente-dos,
+.componente-tres {
+  border-radius: 15px;
+  overflow: hidden;
+  border: 1px solid #b8aca3;
+  background-color: white;
+  width: 270px;
+  height: 345px;
+  display: flex;
+  flex-direction: column;
+}
+
+.componente-tres .contenido {
+  background-color: #ded3cb;
+  padding: 0px; 
+  flex-grow: 0;  
+  height: 60%;   
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.componente-tres .titulo {
+  background-color: #fff;
+  padding: 25px;
+  text-align: center;
+  font-weight: bold;
+  color: #555;
+  height: 50%; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.componente-dos .contenido {
+  background-color: #ded3cb;
+  padding: 40px; 
+  flex-grow: 0;
+  height: 75%; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.componente-dos .titulo {
+  background-color: #fff;
+  padding: 75px; 
+  text-align: center;
+  font-weight: bold;
+  color: #555;
+  height: 25%; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fila-dos {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
